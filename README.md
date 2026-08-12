@@ -50,5 +50,3 @@ pnpm dev
 
 - LinkedIn: https://www.linkedin.com/in/juan-manuel-acu%C3%B1a-mart%C3%ADnez-ba73502a7/
 - GitHub: https://github.com/manuac777
-
-> Un README sencillo y profesional para presentar un portafolio técnico con claridad y diseño moderno.
